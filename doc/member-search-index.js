@@ -1,0 +1,1 @@
+memberSearchIndex = [{"p":"workshop2","c":"Addition","l":"add(int, int)","u":"add(int,int)"},{"p":"workshop2","c":"Addition","l":"Addition()","u":"%3Cinit%3E()","k":"3"},{"p":"workshop2","c":"Addition","l":"calc(int, int)","u":"calc(int,int)"},{"p":"workshop2","c":"Addition","l":"main(String[])","u":"main(java.lang.String[])","k":"6"}];updateSearchResults();
